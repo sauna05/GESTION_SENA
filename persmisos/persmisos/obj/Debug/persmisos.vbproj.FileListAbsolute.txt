@@ -1,0 +1,25 @@
+C:\Users\Jaider Parada\AppData\Local\Temporary Projects\persmisos\bin\Debug\persmisos.exe.config
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\bin\Debug\persmisos.exe.config
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\bin\Debug\persmisos.exe
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\bin\Debug\persmisos.pdb
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\bin\Debug\persmisos.xml
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.Form1.resources
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.Resources.resources
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.vbproj.GenerateResource.Cache
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.exe
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.xml
+C:\Users\Jaider Parada\Documents\Visual Studio 2012\Projects\persmisos\persmisos\obj\Debug\persmisos.pdb
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.exe.config
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.exe
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.xml
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.pdb
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.exe
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.pdb
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.xml
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.Form1.resources
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.Resources.resources
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.vbproj.GenerateResource.Cache
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.exe.manifest
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\bin\Debug\persmisos.application
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.exe.manifest
+C:\Users\Aprendiz\Desktop\persmisos\persmisos\obj\Debug\persmisos.application

@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="academico.exe" version="1.0.0.41" publicKeyToken="268a14de25a93b04" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="academico" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="academico.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Opciones del manifiesto de Control de cuentas de usuario
+          Si desea cambiar el nivel de Control de cuentas de usuario de Windows, reemplace el 
+          nodo requestedExecutionLevel por alguno de los siguientes.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         Si desea usar la virtualización de archivos y del Registro para la 
+         compatibilidad con versiones anteriores, elimine el nodo requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="academico.exe" size="654848">
+      <assemblyIdentity name="academico" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>2yLvKL69433MSfwvvhrt5CsGhNaj3oNWUKtoDc8PuWI=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Microsoft.VisualBasic.PowerPacks.Vs.dll" size="269344">
+      <assemblyIdentity name="Microsoft.VisualBasic.PowerPacks.Vs" version="10.0.0.0" publicKeyToken="B03F5F7F11D50A3A" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>jdtxd2sS/GAR6K8OHfT7S3JBSwXU0RywsX+ucaNWQF4=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="es\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll" size="65128">
+      <assemblyIdentity name="Microsoft.VisualBasic.PowerPacks.Vs.resources" version="10.0.0.0" publicKeyToken="B03F5F7F11D50A3A" language="es" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>QjXo/oxJjWPp0n/EL8Jjl6a068+OXkSoZPUSenNf+Hk=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="academico.exe.config" size="186">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>h0UeIdteCM29dGVw07LmHp593fPbh0IN11GyN3f2uRA=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=DESKTOP-LKD46VQ\Aprendiz" issuerKeyHash="7408d231a04c915bc0770bb92ab10df41f32c6c1" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>sJB4/arevOB3VxdQ3kP8BiQJD4RM8f0wrBq/h6X2ixM=</DigestValue></Reference></SignedInfo><SignatureValue>LtRDwgL0vjmewxlH8HGmD1jJXa8wltAfBH3PLizO5JmxAohP4fjBBw5ahcUfDO64XmSvfftbN+1wA+4MfMObvaW/bjbWpdviWdxtcbQcVrlXBbwMSopNd/+yuTv2QbOZ7+maDnQg0X6VnPE29vok6rEvael7qpGae6YZlAn9a3Y=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>vC/GgtTgyzmwNAMBVecagHgBD2bpJt0dMMsJQ3s7dj8V0+DZUFmE1dyEMIVNtgeGa+wmaPJREU0oQeDP9h/32nrit1rE0itndtzKzKrH9BhI7IOQFmLi9Fpu0aYvMUiVmsl/F0GmpN38fV0BV5JV7zOUEosxatih3t3Z9QUxqjE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="138bf6a587bf1aac30fdf14c840f092406fc43de50175777e0bcdeaafd7890b0" Description="" Url=""><as:assemblyIdentity name="academico.exe" version="1.0.0.41" publicKeyToken="268a14de25a93b04" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DESKTOP-LKD46VQ\Aprendiz</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>KG/xVYhwdpUFK1qTdZOFAy+F8YF0g6yWSa4tfiqGxsA=</DigestValue></Reference></SignedInfo><SignatureValue>RJK6Bf5J1XuGtFkD0FGYH0Vy4hzxozbfjzO0tHdhjBHhImIco900lnAt7B9wKWuB3Y121Qm+Ap0taX+PM/ZKeo0epmQMRK8owJ5hbeDO0JhoW7jD651k/E534YE9U/lTg64ospphLEYFXQpAeTeWQc5buP+iodLHds1l4TG8YD0=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>vC/GgtTgyzmwNAMBVecagHgBD2bpJt0dMMsJQ3s7dj8V0+DZUFmE1dyEMIVNtgeGa+wmaPJREU0oQeDP9h/32nrit1rE0itndtzKzKrH9BhI7IOQFmLi9Fpu0aYvMUiVmsl/F0GmpN38fV0BV5JV7zOUEosxatih3t3Z9QUxqjE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB+TCCAWKgAwIBAgIQYkb/HwyFQJlI0ih6uG+U0zANBgkqhkiG9w0BAQsFADA7MTkwNwYDVQQDHjAARABFAFMASwBUAE8AUAAtAEwASwBEADQANgBWAFEAXABBAHAAcgBlAG4AZABpAHowHhcNMjUwMTE3MTQyNDA5WhcNMjYwMTE3MjAyNDA5WjA7MTkwNwYDVQQDHjAARABFAFMASwBUAE8AUAAtAEwASwBEADQANgBWAFEAXABBAHAAcgBlAG4AZABpAHowgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBALwvxoLU4Ms5sDQDAVXnGoB4AQ9m6SbdHTDLCUN7O3Y/FdPg2VBZhNXchDCFTbYHhmvsJmjyURFNKEHgz/Yf99p64rdaxNIrZ3bcysyqx/QYSOyDkBZi4vRabtGmLzFIlZrJfxdBpqTd/H1dAVeSVe8zlBKLMWrYod7d2fUFMaoxAgMBAAEwDQYJKoZIhvcNAQELBQADgYEAllC5M7zOqfLh7C79vGnSrRf4el8aFct12M+pHSFL0RG0R1MKgflWhL4LokjZ45gpIqQsTCCW9i119fy5IKD8YQy+4Dbc+OyhP8irfAIzrQXwG+l+w4AqUx7wL9V0TkeMlCJKBh+rtq0boi34GgX+n12mK/cScnW3iLS+PsqTtG4=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
